@@ -972,5 +972,27 @@
     ],
     "genres": [],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-11-28T05:31:14Z",
+    "track_id": "0dpusM1gM6ULx0QvjJctbT",
+    "name": "Pictures of You",
+    "artists": [
+      "Drugdealer",
+      "Kate Bollinger"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.31,
+      "danceability": 0.927,
+      "valence": 0.783,
+      "acousticness": 0.507,
+      "instrumentalness": 0.705,
+      "speechiness": 0.0661,
+      "tempo": 114.513,
+      "liveness": 0.104,
+      "loudness": -14.604,
+      "source": "reccobeats"
+    }
   }
 ]
