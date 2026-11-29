@@ -950,5 +950,26 @@
       "loudness": -14.604,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-11-28T22:38:17Z",
+    "track_id": "7gQ5c5HY6zMsIck6QLY9dJ",
+    "name": "Hurricane",
+    "artists": [
+      "Bridgit Mendler"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.825,
+      "danceability": 0.757,
+      "valence": 0.446,
+      "acousticness": 0.0398,
+      "instrumentalness": 2.63e-06,
+      "speechiness": 0.0701,
+      "tempo": 95.01,
+      "liveness": 0.0798,
+      "loudness": -4.062,
+      "source": "reccobeats"
+    }
   }
 ]

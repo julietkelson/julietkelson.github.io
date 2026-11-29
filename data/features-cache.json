@@ -3735,6 +3735,21 @@
       "valence": 0.761
     }
   },
+  "7gQ5c5HY6zMsIck6QLY9dJ": {
+    "cached_at": "2026-11-29T01:02:37Z",
+    "features": {
+      "acousticness": 0.0398,
+      "danceability": 0.757,
+      "energy": 0.825,
+      "instrumentalness": 2.63e-06,
+      "liveness": 0.0798,
+      "loudness": -4.062,
+      "source": "reccobeats",
+      "speechiness": 0.0701,
+      "tempo": 95.01,
+      "valence": 0.446
+    }
+  },
   "7iIoMlJdUvPsnbuMdcQM12": {
     "cached_at": "2026-10-26T21:20:47Z",
     "features": {

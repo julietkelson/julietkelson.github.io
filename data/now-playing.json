@@ -1,28 +1,24 @@
 {
-  "fetched_at": "2026-11-28T19:54:04Z",
-  "played_at": "2026-11-28T05:31:14.709Z",
+  "fetched_at": "2026-11-29T01:02:37Z",
+  "played_at": "2026-11-28T22:38:17.603Z",
   "track": {
-    "id": "0dpusM1gM6ULx0QvjJctbT",
-    "name": "Pictures of You",
+    "id": "7gQ5c5HY6zMsIck6QLY9dJ",
+    "name": "Hurricane",
     "artists": [
       {
-        "id": "0tMnuEXTeJeHbslcV8OybJ",
-        "name": "Drugdealer"
-      },
-      {
-        "id": "4eArh1v6UwBbKkjdgHCned",
-        "name": "Kate Bollinger"
+        "id": "4VhL8KLjVso4vLfOLVViTb",
+        "name": "Bridgit Mendler"
       }
     ],
     "album": {
-      "name": "Hiding in Plain Sight",
-      "release_date": "2022-10-28",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e206a794a9ec45516eb6de6d"
+      "name": "Hello My Name Is...",
+      "release_date": "2012-01-01",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c0758d813c09f649f630f405"
     },
-    "duration_ms": 189466,
+    "duration_ms": 243986,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/0dpusM1gM6ULx0QvjJctbT"
+      "spotify": "https://open.spotify.com/track/7gQ5c5HY6zMsIck6QLY9dJ"
     }
   }
 }
