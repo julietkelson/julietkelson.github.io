@@ -971,5 +971,26 @@
       "loudness": -4.062,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-11-29T00:07:08Z",
+    "track_id": "07HPV6hzecJmMJwsIX8YVU",
+    "name": "He Could Be the One",
+    "artists": [
+      "Hannah Montana"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.894,
+      "danceability": 0.602,
+      "valence": 0.643,
+      "acousticness": 0.00154,
+      "instrumentalness": 0.0,
+      "speechiness": 0.032,
+      "tempo": 125.988,
+      "liveness": 0.433,
+      "loudness": -3.975,
+      "source": "reccobeats"
+    }
   }
 ]
