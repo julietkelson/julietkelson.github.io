@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T04:13:57Z",
+  "generated_at": "2026-11-30T15:39:59Z",
   "window": {
-    "plays_used": 95,
-    "plays_with_features": 16
+    "plays_used": 96,
+    "plays_with_features": 17
   },
   "totals": {
-    "plays": 95,
+    "plays": 96,
     "unique_artists": 8
   },
   "audio_features_mean": {
-    "energy": 0.3527,
-    "danceability": 0.4972,
-    "valence": 0.4565,
-    "acousticness": 0.7241,
-    "instrumentalness": 0.5236,
-    "speechiness": 0.0416
+    "energy": 0.3432,
+    "danceability": 0.5019,
+    "valence": 0.4498,
+    "acousticness": 0.7349,
+    "instrumentalness": 0.4933,
+    "speechiness": 0.0415
   },
-  "tempo_mean_bpm": 109.71,
+  "tempo_mean_bpm": 110.51,
   "top_genres": [
     {
       "name": "christmas",
-      "count": 12
+      "count": 13
     }
   ],
   "daily_series": [
@@ -44,9 +44,9 @@
     },
     {
       "date": "2026-11-30",
-      "energy": 0.2402,
-      "valence": 0.4017,
-      "plays": 12
+      "energy": 0.2364,
+      "valence": 0.3972,
+      "plays": 13
     }
   ]
 }

@@ -1228,5 +1228,28 @@
       "loudness": -10.577,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-11-30T01:21:06Z",
+    "track_id": "4YhY2qHdBmSX33uj8ms0oq",
+    "name": "O Tannenbaum - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.908,
+      "danceability": 0.577,
+      "energy": 0.191,
+      "instrumentalness": 0.00824,
+      "liveness": 0.126,
+      "loudness": -15.938,
+      "source": "reccobeats",
+      "speechiness": 0.0405,
+      "tempo": 123.338,
+      "valence": 0.343
+    }
   }
 ]
