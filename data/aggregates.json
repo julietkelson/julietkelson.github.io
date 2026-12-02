@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T06:08:00Z",
+  "generated_at": "2026-12-02T02:22:01Z",
   "window": {
-    "plays_used": 96,
+    "plays_used": 108,
     "plays_with_features": 17
   },
   "totals": {
-    "plays": 96,
-    "unique_artists": 8
+    "plays": 108,
+    "unique_artists": 10
   },
   "audio_features_mean": {
     "energy": 0.3432,
@@ -21,6 +21,10 @@
     {
       "name": "christmas",
       "count": 13
+    },
+    {
+      "name": "singer-songwriter",
+      "count": 1
     }
   ],
   "daily_series": [

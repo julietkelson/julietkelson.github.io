@@ -1251,5 +1251,128 @@
       "tempo": 123.338,
       "valence": 0.343
     }
+  },
+  {
+    "logged_at": "2026-12-02T00:27:30Z",
+    "track_id": "6JtquM5z5dHAasE2FneWgP",
+    "name": "I Won\u2019t Cry",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:31:01Z",
+    "track_id": "0Rxs96nQeboThWCNzP4H0c",
+    "name": "Champagne",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:34:30Z",
+    "track_id": "3h7YuJtnEZbI9WtUVgogAu",
+    "name": "Twiggy",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:39:37Z",
+    "track_id": "30LhXbIEA2tqqL0yHXIRu9",
+    "name": "Jamie",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:44:01Z",
+    "track_id": "5SXmG8hkBErXiKqALTPIwl",
+    "name": "Wine Drunk",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:50:08Z",
+    "track_id": "0fGwmoGoREXHqwHvcqptno",
+    "name": "Yellow Rose",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T00:53:30Z",
+    "track_id": "1BNeebWyMKE93hGYHPUGzo",
+    "name": "Burn Me Blue",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:20:58Z",
+    "track_id": "2aST6n3igBIOhdoCZQcmmX",
+    "name": "Moon So High",
+    "artists": [
+      "Remi Wolf",
+      "John Mayer"
+    ],
+    "genres": [
+      "singer-songwriter"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:25:12Z",
+    "track_id": "3dS2pJxdGvqTW4g5inn3JZ",
+    "name": "Covered In Mud",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:28:49Z",
+    "track_id": "79N1to1hoaLfirS5M8H88A",
+    "name": "Guess",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:34:31Z",
+    "track_id": "5SXmG8hkBErXiKqALTPIwl",
+    "name": "Wine Drunk",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:38:02Z",
+    "track_id": "0Rxs96nQeboThWCNzP4H0c",
+    "name": "Champagne",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
   }
 ]
