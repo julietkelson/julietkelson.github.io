@@ -1374,5 +1374,394 @@
     ],
     "genres": [],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T01:41:23Z",
+    "track_id": "1BNeebWyMKE93hGYHPUGzo",
+    "name": "Burn Me Blue",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T02:34:45Z",
+    "track_id": "1BNeebWyMKE93hGYHPUGzo",
+    "name": "Burn Me Blue",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T02:44:27Z",
+    "track_id": "30LhXbIEA2tqqL0yHXIRu9",
+    "name": "Jamie",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T02:50:05Z",
+    "track_id": "1j8z4TTjJ1YOdoFEDwJTQa",
+    "name": "Ain't It Fun",
+    "artists": [
+      "Paramore"
+    ],
+    "genres": [
+      "pop punk",
+      "emo"
+    ],
+    "audio_features": {
+      "acousticness": 0.154,
+      "danceability": 0.61,
+      "energy": 0.893,
+      "instrumentalness": 4.41e-05,
+      "liveness": 0.021,
+      "loudness": -3.681,
+      "source": "reccobeats",
+      "speechiness": 0.0921,
+      "tempo": 104.031,
+      "valence": 0.673
+    }
+  },
+  {
+    "logged_at": "2026-12-02T02:54:40Z",
+    "track_id": "7jb1ZSirsHV1H2cLTNbqDX",
+    "name": "Crossing Muddy Waters",
+    "artists": [
+      "I'm With Her",
+      "Sara Watkins",
+      "Sarah Jarosz",
+      "Aoife O'Donovan"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": {
+      "acousticness": 0.907,
+      "danceability": 0.596,
+      "energy": 0.256,
+      "instrumentalness": 8.43e-06,
+      "liveness": 0.118,
+      "loudness": -9.947,
+      "source": "reccobeats",
+      "speechiness": 0.0294,
+      "tempo": 115.187,
+      "valence": 0.342
+    }
+  },
+  {
+    "logged_at": "2026-12-02T02:59:25Z",
+    "track_id": "5MhqCzQuPwHEVGS2i5zHOz",
+    "name": "Love At The Five & Dime",
+    "artists": [
+      "Nanci Griffith"
+    ],
+    "genres": [
+      "folk",
+      "americana",
+      "singer-songwriter"
+    ],
+    "audio_features": {
+      "acousticness": 0.611,
+      "danceability": 0.579,
+      "energy": 0.223,
+      "instrumentalness": 0.0,
+      "liveness": 0.0918,
+      "loudness": -16.828,
+      "source": "reccobeats",
+      "speechiness": 0.0339,
+      "tempo": 77.498,
+      "valence": 0.556
+    }
+  },
+  {
+    "logged_at": "2026-12-02T03:04:07Z",
+    "track_id": "0wlnX3NvP2HqzsfkBZO2wb",
+    "name": "Something in the Way She Moves - 2019 Remaster",
+    "artists": [
+      "James Taylor"
+    ],
+    "genres": [
+      "folk rock",
+      "singer-songwriter",
+      "soft rock"
+    ],
+    "audio_features": {
+      "energy": 0.134,
+      "danceability": 0.437,
+      "valence": 0.462,
+      "acousticness": 0.681,
+      "instrumentalness": 6.71e-05,
+      "speechiness": 0.0326,
+      "tempo": 150.81,
+      "liveness": 0.112,
+      "loudness": -18.884,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T04:54:14Z",
+    "track_id": "0j0Xae7CpwZHoC1QFhIpFb",
+    "name": "Bottle",
+    "artists": [
+      "Remi Wolf"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T04:59:05Z",
+    "track_id": "6xcSL2he3cuh2OSkAlbubf",
+    "name": "The Lucky One",
+    "artists": [
+      "Alison Krauss & Union Station"
+    ],
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "christian bluegrass"
+    ],
+    "audio_features": {
+      "energy": 0.368,
+      "danceability": 0.44,
+      "valence": 0.732,
+      "acousticness": 0.808,
+      "instrumentalness": 3.86e-05,
+      "speechiness": 0.0311,
+      "tempo": 168.754,
+      "liveness": 0.111,
+      "loudness": -11.454,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T05:06:47Z",
+    "track_id": "2cNELi1hzt3eWwYHYkJKub",
+    "name": "You Can Close Your Eyes - 2019 Remaster",
+    "artists": [
+      "James Taylor"
+    ],
+    "genres": [
+      "folk rock",
+      "singer-songwriter",
+      "soft rock"
+    ],
+    "audio_features": {
+      "energy": 0.124,
+      "danceability": 0.529,
+      "valence": 0.323,
+      "acousticness": 0.578,
+      "instrumentalness": 0.00266,
+      "speechiness": 0.0312,
+      "tempo": 135.014,
+      "liveness": 0.105,
+      "loudness": -19.808,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T05:14:54Z",
+    "track_id": "5VRfEb2UQu0arhEnGEYxDr",
+    "name": "Steamroller Blues - 2019 Remaster",
+    "artists": [
+      "James Taylor"
+    ],
+    "genres": [
+      "folk rock",
+      "singer-songwriter",
+      "soft rock"
+    ],
+    "audio_features": {
+      "energy": 0.266,
+      "danceability": 0.548,
+      "valence": 0.552,
+      "acousticness": 0.772,
+      "instrumentalness": 0.000113,
+      "speechiness": 0.0388,
+      "tempo": 109.09,
+      "liveness": 0.14,
+      "loudness": -15.024,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T05:16:59Z",
+    "track_id": "3oIO9p1JREoHLDwLWOwYhN",
+    "name": "Oh Baby, Don't You Loose Your Lip on Me - 2019 Remaster",
+    "artists": [
+      "James Taylor"
+    ],
+    "genres": [
+      "folk rock",
+      "singer-songwriter",
+      "soft rock"
+    ],
+    "audio_features": {
+      "energy": 0.131,
+      "danceability": 0.612,
+      "valence": 0.663,
+      "acousticness": 0.878,
+      "instrumentalness": 0.000707,
+      "speechiness": 0.0522,
+      "tempo": 96.723,
+      "liveness": 0.158,
+      "loudness": -21.692,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T05:23:25Z",
+    "track_id": "6N3z0CqnHGpPgZoEfSakqf",
+    "name": "Blossom - 2019 Remaster",
+    "artists": [
+      "James Taylor"
+    ],
+    "genres": [
+      "folk rock",
+      "singer-songwriter",
+      "soft rock"
+    ],
+    "audio_features": {
+      "energy": 0.294,
+      "danceability": 0.709,
+      "valence": 0.458,
+      "acousticness": 0.836,
+      "instrumentalness": 0.385,
+      "speechiness": 0.0375,
+      "tempo": 107.983,
+      "liveness": 0.121,
+      "loudness": -18.108,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-02T21:21:04Z",
+    "track_id": "1ATlizzGHVGShiLi0QY0Am",
+    "name": "Caleb Meyer",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T21:45:09Z",
+    "track_id": "3uhsb5b3gYgtRW3c9CaNRl",
+    "name": "Good Til Now",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T21:49:40Z",
+    "track_id": "4q6sGCfPcOOj7cRdxFdWMn",
+    "name": "The Devil Had A Hold Of Me",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T21:58:55Z",
+    "track_id": "52NdGqCZMNb7thK9UTfiUs",
+    "name": "My Morphine",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T22:01:36Z",
+    "track_id": "7lsJZdfXQdWM1gGrFqcnS9",
+    "name": "One Morning",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-02T22:10:03Z",
+    "track_id": "7rkORhfME3WM7FL33swaxr",
+    "name": "Miner's Refrain",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T00:30:02Z",
+    "track_id": "173nDaqQ3J7eLJPtmEnt6L",
+    "name": "I\u2019m Not Afraid To Die",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
   }
 ]
