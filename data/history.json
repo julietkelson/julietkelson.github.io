@@ -1763,5 +1763,469 @@
       "christian bluegrass"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T02:41:45Z",
+    "track_id": "173nDaqQ3J7eLJPtmEnt6L",
+    "name": "I\u2019m Not Afraid To Die",
+    "artists": [
+      "Gillian Welch"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T02:51:51Z",
+    "track_id": "7uNgFlcMfpYMt3bbqREIE3",
+    "name": "Join Me in a Dream",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.164,
+      "danceability": 0.521,
+      "valence": 0.128,
+      "acousticness": 0.976,
+      "instrumentalness": 0.00511,
+      "speechiness": 0.0471,
+      "tempo": 66.704,
+      "liveness": 0.0843,
+      "loudness": -12.403,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T02:58:19Z",
+    "track_id": "03nVaudcIV9z2XjgB6PlHa",
+    "name": "Just Me This Year",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.337,
+      "danceability": 0.691,
+      "valence": 0.388,
+      "acousticness": 0.852,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0517,
+      "tempo": 121.052,
+      "liveness": 0.103,
+      "loudness": -6.376,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T11:09:54Z",
+    "track_id": "03nVaudcIV9z2XjgB6PlHa",
+    "name": "Just Me This Year",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.337,
+      "danceability": 0.691,
+      "valence": 0.388,
+      "acousticness": 0.852,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0517,
+      "tempo": 121.052,
+      "liveness": 0.103,
+      "loudness": -6.376,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T13:33:10Z",
+    "track_id": "03nVaudcIV9z2XjgB6PlHa",
+    "name": "Just Me This Year",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.337,
+      "danceability": 0.691,
+      "valence": 0.388,
+      "acousticness": 0.852,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0517,
+      "tempo": 121.052,
+      "liveness": 0.103,
+      "loudness": -6.376,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T13:57:30Z",
+    "track_id": "4vhmvwGjTwVmIzV80cGhTH",
+    "name": "Is it Jim?",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T14:00:18Z",
+    "track_id": "09ef2F9RHXNjAGhCZwhlyh",
+    "name": "I Love the Way You're Breaking My Heart",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.202,
+      "danceability": 0.591,
+      "valence": 0.472,
+      "acousticness": 0.936,
+      "instrumentalness": 6.36e-05,
+      "speechiness": 0.0355,
+      "tempo": 87.131,
+      "liveness": 0.118,
+      "loudness": -6.445,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T14:42:24Z",
+    "track_id": "09ef2F9RHXNjAGhCZwhlyh",
+    "name": "I Love the Way You're Breaking My Heart",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.202,
+      "danceability": 0.591,
+      "valence": 0.472,
+      "acousticness": 0.936,
+      "instrumentalness": 6.36e-05,
+      "speechiness": 0.0355,
+      "tempo": 87.131,
+      "liveness": 0.118,
+      "loudness": -6.445,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T14:46:16Z",
+    "track_id": "1sqn0LWWNkKM8XYaIyaw10",
+    "name": "Any Little Time",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.239,
+      "danceability": 0.652,
+      "valence": 0.56,
+      "acousticness": 0.975,
+      "instrumentalness": 0.0332,
+      "speechiness": 0.0448,
+      "tempo": 123.806,
+      "liveness": 0.133,
+      "loudness": -11.341,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T14:51:02Z",
+    "track_id": "0vGS7srr6FGqgFElP3g1yQ",
+    "name": "Go on Shining (feat. Jon Batiste)",
+    "artists": [
+      "Rachael & Vilray",
+      "Jon Batiste"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.23,
+      "danceability": 0.574,
+      "valence": 0.375,
+      "acousticness": 0.975,
+      "instrumentalness": 0.00255,
+      "speechiness": 0.0412,
+      "tempo": 94.668,
+      "liveness": 0.117,
+      "loudness": -8.991,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T14:54:24Z",
+    "track_id": "0vCRD10N8UGJ2OJGsDqSJD",
+    "name": "Forever Never Lasts",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T18:15:41Z",
+    "track_id": "70o9lZxBe86XLvQCywNdJ9",
+    "name": "Let's Make Love on This Plane",
+    "artists": [
+      "Rachael & Vilray"
+    ],
+    "genres": [
+      "jazz pop",
+      "vocal jazz"
+    ],
+    "audio_features": {
+      "energy": 0.187,
+      "danceability": 0.829,
+      "valence": 0.472,
+      "acousticness": 0.936,
+      "instrumentalness": 0.000144,
+      "speechiness": 0.0557,
+      "tempo": 119.028,
+      "liveness": 0.11,
+      "loudness": -8.775,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T18:44:18Z",
+    "track_id": "6OIvQ2YzNJ2tckkVkUqieI",
+    "name": "Wild and Clear and Blue",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T22:09:22Z",
+    "track_id": "6VWqR8xIVeWkHjSbaPJ3bP",
+    "name": "Find My Way to You",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T22:09:29Z",
+    "track_id": "6VWqR8xIVeWkHjSbaPJ3bP",
+    "name": "Find My Way to You",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-03T22:19:07Z",
+    "track_id": "37JISltgxizbDAyNEEqkTY",
+    "name": "Planet Telex",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.881,
+      "danceability": 0.429,
+      "valence": 0.258,
+      "acousticness": 0.0213,
+      "instrumentalness": 0.688,
+      "speechiness": 0.107,
+      "tempo": 148.963,
+      "liveness": 0.607,
+      "loudness": -8.013,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T22:23:13Z",
+    "track_id": "7oDFvnqXkXuiZa1sACXobj",
+    "name": "The Bends",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.755,
+      "danceability": 0.23,
+      "valence": 0.312,
+      "acousticness": 0.0115,
+      "instrumentalness": 0.141,
+      "speechiness": 0.0658,
+      "tempo": 91.608,
+      "liveness": 0.363,
+      "loudness": -8.065,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T22:27:46Z",
+    "track_id": "2a1iMaoWQ5MnvLFBDv4qkf",
+    "name": "High and Dry",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.383,
+      "danceability": 0.419,
+      "valence": 0.35,
+      "acousticness": 0.0724,
+      "instrumentalness": 0.0176,
+      "speechiness": 0.0256,
+      "tempo": 87.568,
+      "liveness": 0.0896,
+      "loudness": -11.782,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-03T22:31:01Z",
+    "track_id": "76RAlQcfuQknnQFruYDj6Q",
+    "name": "Bones",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.705,
+      "danceability": 0.336,
+      "valence": 0.419,
+      "acousticness": 0.00154,
+      "instrumentalness": 0.606,
+      "speechiness": 0.0519,
+      "tempo": 101.473,
+      "liveness": 0.168,
+      "loudness": -8.284,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-04T01:05:20Z",
+    "track_id": "1tZcw7GtIqviL32bzaKdSo",
+    "name": "(Nice Dream)",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.566,
+      "danceability": 0.263,
+      "valence": 0.375,
+      "acousticness": 0.163,
+      "instrumentalness": 0.261,
+      "speechiness": 0.0344,
+      "tempo": 172.851,
+      "liveness": 0.225,
+      "loudness": -11.075,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-04T01:17:57Z",
+    "track_id": "1tZcw7GtIqviL32bzaKdSo",
+    "name": "(Nice Dream)",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.566,
+      "danceability": 0.263,
+      "valence": 0.375,
+      "acousticness": 0.163,
+      "instrumentalness": 0.261,
+      "speechiness": 0.0344,
+      "tempo": 172.851,
+      "liveness": 0.225,
+      "loudness": -11.075,
+      "source": "reccobeats"
+    }
   }
 ]

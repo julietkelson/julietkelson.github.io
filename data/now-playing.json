@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-03T00:48:04Z",
-  "played_at": "2026-12-03T00:30:02.861Z",
+  "fetched_at": "2026-12-04T01:32:26Z",
+  "played_at": "2026-12-04T01:17:57.279Z",
   "track": {
-    "id": "173nDaqQ3J7eLJPtmEnt6L",
-    "name": "I\u2019m Not Afraid To Die",
+    "id": "1tZcw7GtIqviL32bzaKdSo",
+    "name": "(Nice Dream)",
     "artists": [
       {
-        "id": "2H5elA2mJKrHmqkN9GSfkz",
-        "name": "Gillian Welch"
+        "id": "4Z8W4fKeB5YxbusRsdQVPb",
+        "name": "Radiohead"
       }
     ],
     "album": {
-      "name": "Hell Among The Yearlings",
-      "release_date": "1998-07-28",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b609f7b6aec72b351dbc4628"
+      "name": "The Bends",
+      "release_date": "1995-03-13",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12"
     },
-    "duration_ms": 207600,
+    "duration_ms": 233226,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/173nDaqQ3J7eLJPtmEnt6L"
+      "spotify": "https://open.spotify.com/track/1tZcw7GtIqviL32bzaKdSo"
     }
   }
 }

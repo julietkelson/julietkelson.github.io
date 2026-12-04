@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-03T00:48:04Z",
+  "generated_at": "2026-12-04T01:32:26Z",
   "window": {
-    "plays_used": 128,
-    "plays_with_features": 26
+    "plays_used": 149,
+    "plays_with_features": 41
   },
   "totals": {
-    "plays": 128,
-    "unique_artists": 19
+    "plays": 149,
+    "unique_artists": 22
   },
   "audio_features_mean": {
-    "energy": 0.3278,
-    "danceability": 0.5228,
-    "valence": 0.4772,
-    "acousticness": 0.72,
-    "instrumentalness": 0.3375,
-    "speechiness": 0.0417
+    "energy": 0.3565,
+    "danceability": 0.521,
+    "valence": 0.4424,
+    "acousticness": 0.6693,
+    "instrumentalness": 0.2632,
+    "speechiness": 0.0444
   },
-  "tempo_mean_bpm": 113.22,
+  "tempo_mean_bpm": 113.67,
   "top_genres": [
+    {
+      "name": "americana",
+      "count": 13
+    },
+    {
+      "name": "bluegrass",
+      "count": 13
+    },
+    {
+      "name": "christian bluegrass",
+      "count": 13
+    },
     {
       "name": "christmas",
       "count": 13
     },
     {
-      "name": "americana",
-      "count": 9
-    },
-    {
-      "name": "bluegrass",
-      "count": 9
-    },
-    {
-      "name": "christian bluegrass",
-      "count": 9
-    },
-    {
       "name": "folk",
-      "count": 9
+      "count": 13
     }
   ],
   "daily_series": [
@@ -69,6 +69,18 @@
       "energy": 0.2988,
       "valence": 0.529,
       "plays": 31
+    },
+    {
+      "date": "2026-12-03",
+      "energy": 0.3815,
+      "valence": 0.3832,
+      "plays": 20
+    },
+    {
+      "date": "2026-12-04",
+      "energy": 0.566,
+      "valence": 0.375,
+      "plays": 2
     }
   ]
 }
