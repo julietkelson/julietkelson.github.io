@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T01:12:54Z",
+  "generated_at": "2026-12-06T08:56:26Z",
   "window": {
-    "plays_used": 160,
-    "plays_with_features": 52
+    "plays_used": 161,
+    "plays_with_features": 53
   },
   "totals": {
-    "plays": 160,
+    "plays": 161,
     "unique_artists": 22
   },
   "audio_features_mean": {
-    "energy": 0.3781,
-    "danceability": 0.4915,
-    "valence": 0.433,
-    "acousticness": 0.6471,
-    "instrumentalness": 0.2841,
-    "speechiness": 0.0453
+    "energy": 0.3718,
+    "danceability": 0.4868,
+    "valence": 0.4266,
+    "acousticness": 0.6535,
+    "instrumentalness": 0.2788,
+    "speechiness": 0.0454
   },
-  "tempo_mean_bpm": 112.65,
+  "tempo_mean_bpm": 112.19,
   "top_genres": [
     {
       "name": "christmas",
-      "count": 19
+      "count": 20
     },
     {
       "name": "americana",
@@ -90,9 +90,9 @@
     },
     {
       "date": "2026-12-06",
-      "energy": 0.2392,
-      "valence": 0.3724,
-      "plays": 6
+      "energy": 0.211,
+      "valence": 0.3332,
+      "plays": 7
     }
   ]
 }
