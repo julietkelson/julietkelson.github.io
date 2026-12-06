@@ -2323,5 +2323,167 @@
       "loudness": -8.41,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-12-05T23:59:14Z",
+    "track_id": "5XuU9htN358NTMCcqRvfDV",
+    "name": "Bullet Proof ... I Wish I Was",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "energy": 0.359,
+      "danceability": 0.45,
+      "valence": 0.0776,
+      "acousticness": 0.776,
+      "instrumentalness": 0.676,
+      "speechiness": 0.0289,
+      "tempo": 80.915,
+      "liveness": 0.0753,
+      "loudness": -13.559,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:04:39Z",
+    "track_id": "4YhY2qHdBmSX33uj8ms0oq",
+    "name": "O Tannenbaum - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.908,
+      "danceability": 0.577,
+      "energy": 0.191,
+      "instrumentalness": 0.00824,
+      "liveness": 0.126,
+      "loudness": -15.938,
+      "source": "reccobeats",
+      "speechiness": 0.0405,
+      "tempo": 123.338,
+      "valence": 0.343
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:07:04Z",
+    "track_id": "1KYp6R9KfYSna86gFkIhq0",
+    "name": "What Child Is This - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.929,
+      "danceability": 0.326,
+      "energy": 0.3,
+      "instrumentalness": 0.939,
+      "liveness": 0.127,
+      "loudness": -13.766,
+      "source": "reccobeats",
+      "speechiness": 0.0295,
+      "tempo": 85.218,
+      "valence": 0.468
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:11:19Z",
+    "track_id": "5N96qwzTDhbf2y6FWAVz4c",
+    "name": "Linus And Lucy - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.784,
+      "danceability": 0.497,
+      "energy": 0.386,
+      "instrumentalness": 0.927,
+      "liveness": 0.167,
+      "loudness": -14.177,
+      "source": "reccobeats",
+      "speechiness": 0.038,
+      "tempo": 81.774,
+      "valence": 0.695
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:17:25Z",
+    "track_id": "3Y9tu0vssINKFcA90JiLHb",
+    "name": "Christmas Time Is Here - Instrumental",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.966,
+      "danceability": 0.418,
+      "energy": 0.116,
+      "instrumentalness": 0.648,
+      "liveness": 0.138,
+      "loudness": -18.397,
+      "source": "reccobeats",
+      "speechiness": 0.0331,
+      "tempo": 74.923,
+      "valence": 0.0861
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:20:12Z",
+    "track_id": "06Pfxmp9TtC2H00apclouT",
+    "name": "Christmas Time Is Here - Vocal",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "energy": 0.145,
+      "danceability": 0.388,
+      "valence": 0.0914,
+      "acousticness": 0.978,
+      "instrumentalness": 6.86e-06,
+      "speechiness": 0.0321,
+      "tempo": 75.465,
+      "liveness": 0.0997,
+      "loudness": -19.697,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-06T00:22:37Z",
+    "track_id": "4Gu4Z1RQ68h8fQnSDQxfKr",
+    "name": "Skating - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.75,
+      "danceability": 0.473,
+      "energy": 0.297,
+      "instrumentalness": 0.535,
+      "liveness": 0.129,
+      "loudness": -17.103,
+      "source": "reccobeats",
+      "speechiness": 0.0321,
+      "tempo": 130.342,
+      "valence": 0.551
+    }
   }
 ]

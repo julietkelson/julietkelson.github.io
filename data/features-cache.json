@@ -48,6 +48,21 @@
       "valence": 0.229
     }
   },
+  "06Pfxmp9TtC2H00apclouT": {
+    "cached_at": "2026-12-06T01:12:54Z",
+    "features": {
+      "acousticness": 0.978,
+      "danceability": 0.388,
+      "energy": 0.145,
+      "instrumentalness": 6.86e-06,
+      "liveness": 0.0997,
+      "loudness": -19.697,
+      "source": "reccobeats",
+      "speechiness": 0.0321,
+      "tempo": 75.465,
+      "valence": 0.0914
+    }
+  },
   "07HPV6hzecJmMJwsIX8YVU": {
     "cached_at": "2026-11-29T08:39:47Z",
     "features": {
@@ -3144,6 +3159,21 @@
       "speechiness": 0.0336,
       "tempo": 134.752,
       "valence": 0.718
+    }
+  },
+  "5XuU9htN358NTMCcqRvfDV": {
+    "cached_at": "2026-12-06T01:12:51Z",
+    "features": {
+      "acousticness": 0.776,
+      "danceability": 0.45,
+      "energy": 0.359,
+      "instrumentalness": 0.676,
+      "liveness": 0.0753,
+      "loudness": -13.559,
+      "source": "reccobeats",
+      "speechiness": 0.0289,
+      "tempo": 80.915,
+      "valence": 0.0776
     }
   },
   "5YRqeohzKd55kSrRroljjd": {
