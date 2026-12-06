@@ -2487,5 +2487,166 @@
       "tempo": 87.993,
       "valence": 0.0981
     }
+  },
+  {
+    "logged_at": "2026-12-06T19:27:03Z",
+    "track_id": "3WneO6zhskTAI00NpB11Nf",
+    "name": "Hark, The Herald Angels Sing - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.99,
+      "danceability": 0.245,
+      "energy": 0.0422,
+      "instrumentalness": 0.000814,
+      "liveness": 0.155,
+      "loudness": -18.893,
+      "source": "reccobeats",
+      "speechiness": 0.0496,
+      "tempo": 87.993,
+      "valence": 0.0981
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:30:28Z",
+    "track_id": "69hH2X1SjculOZEOahrWQQ",
+    "name": "Christmas Is Coming - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.786,
+      "danceability": 0.385,
+      "energy": 0.346,
+      "instrumentalness": 0.0123,
+      "liveness": 0.096,
+      "loudness": -14.285,
+      "source": "reccobeats",
+      "speechiness": 0.0366,
+      "tempo": 82.679,
+      "valence": 0.795
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:31:34Z",
+    "track_id": "1vH8OmOhfr5Gw6En3wXTh5",
+    "name": "Fur Elise - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.995,
+      "danceability": 0.429,
+      "energy": 0.0826,
+      "instrumentalness": 0.866,
+      "liveness": 0.0966,
+      "loudness": -28.136,
+      "source": "reccobeats",
+      "speechiness": 0.0519,
+      "tempo": 130.531,
+      "valence": 0.29
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:34:51Z",
+    "track_id": "0Wj4AUqKMJ2k4NHhRUoWei",
+    "name": "The Christmas Song - Remastered 2012",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.993,
+      "danceability": 0.342,
+      "energy": 0.154,
+      "instrumentalness": 0.932,
+      "liveness": 0.103,
+      "loudness": -16.553,
+      "source": "reccobeats",
+      "speechiness": 0.039,
+      "tempo": 170.063,
+      "valence": 0.193
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:43:44Z",
+    "track_id": "2H9zsdAjaue3tkg4d27jRm",
+    "name": "Greensleeves",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.931,
+      "danceability": 0.293,
+      "energy": 0.328,
+      "instrumentalness": 0.913,
+      "liveness": 0.212,
+      "loudness": -15.38,
+      "source": "reccobeats",
+      "speechiness": 0.0294,
+      "tempo": 85.536,
+      "valence": 0.492
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:46:13Z",
+    "track_id": "7lniXNKQilhilPfXDGmVOW",
+    "name": "Great Pumpkin Waltz",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.988,
+      "danceability": 0.34,
+      "energy": 0.243,
+      "instrumentalness": 0.893,
+      "liveness": 0.113,
+      "loudness": -16.851,
+      "source": "reccobeats",
+      "speechiness": 0.0381,
+      "tempo": 150.99,
+      "valence": 0.48
+    }
+  },
+  {
+    "logged_at": "2026-12-06T19:48:13Z",
+    "track_id": "0baCR9QLEoMBMDvprSrGQO",
+    "name": "Thanksgiving Theme",
+    "artists": [
+      "Vince Guaraldi Trio"
+    ],
+    "genres": [
+      "christmas"
+    ],
+    "audio_features": {
+      "acousticness": 0.981,
+      "danceability": 0.53,
+      "energy": 0.397,
+      "instrumentalness": 0.96,
+      "liveness": 0.346,
+      "loudness": -10.577,
+      "source": "reccobeats",
+      "speechiness": 0.0269,
+      "tempo": 96.41,
+      "valence": 0.329
+    }
   }
 ]
