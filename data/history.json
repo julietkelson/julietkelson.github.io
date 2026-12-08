@@ -2648,5 +2648,142 @@
       "tempo": 96.41,
       "valence": 0.329
     }
+  },
+  {
+    "logged_at": "2026-12-07T04:49:21Z",
+    "track_id": "6FmvWOxXKBgeD0hkS8vjaL",
+    "name": "The Great Pumpkin Waltz",
+    "artists": [
+      "Vince Guaraldi"
+    ],
+    "genres": [
+      "jazz"
+    ],
+    "audio_features": {
+      "energy": 0.263,
+      "danceability": 0.274,
+      "valence": 0.52,
+      "acousticness": 0.95,
+      "instrumentalness": 0.956,
+      "speechiness": 0.049,
+      "tempo": 214.655,
+      "liveness": 0.147,
+      "loudness": -17.244,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-07T18:33:47Z",
+    "track_id": "5BM5gHzFEgA1D72AtXdM6S",
+    "name": "Leaving Train (The Hickory Show)",
+    "artists": [
+      "Gillian Welch",
+      "David Rawlings"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-07T18:39:08Z",
+    "track_id": "5GXJeXoh8FT2uNuOOZQ57r",
+    "name": "Tear My Stillhouse Down (The Hickory Show)",
+    "artists": [
+      "Gillian Welch",
+      "David Rawlings"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-07T18:48:36Z",
+    "track_id": "3aDPbCHtycLrqSavtyuDxF",
+    "name": "Pancho And Lefty (The Hickory Show)",
+    "artists": [
+      "Gillian Welch",
+      "David Rawlings"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-07T22:08:14Z",
+    "track_id": "7zW1oZZy5m8zpJZfRfwGKv",
+    "name": "Ancient Light",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-07T22:11:50Z",
+    "track_id": "6OIvQ2YzNJ2tckkVkUqieI",
+    "name": "Wild and Clear and Blue",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T03:35:37Z",
+    "track_id": "3HMCOtCFnWfdVVpBDofo81",
+    "name": "Sisters of the Night Watch",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
   }
 ]
