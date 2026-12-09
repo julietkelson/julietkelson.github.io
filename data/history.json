@@ -2785,5 +2785,105 @@
       "christian bluegrass"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T17:18:25Z",
+    "track_id": "3HMCOtCFnWfdVVpBDofo81",
+    "name": "Sisters of the Night Watch",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T17:22:06Z",
+    "track_id": "0ibBadspuQhfh5xHbQmLhX",
+    "name": "Different Rocks, Different Hills",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T17:42:06Z",
+    "track_id": "2AlZCPkcYibN30Cbx7zaIA",
+    "name": "Mother Eagle (Sing Me Alive)",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T17:42:37Z",
+    "track_id": "2AlZCPkcYibN30Cbx7zaIA",
+    "name": "Mother Eagle (Sing Me Alive)",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-08T17:47:09Z",
+    "track_id": "22tEClKxhwI4tZERopp1M4",
+    "name": "Only Daughter",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
   }
 ]

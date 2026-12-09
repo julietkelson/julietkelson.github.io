@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T16:53:15Z",
-  "played_at": "2026-12-08T03:35:37.362Z",
+  "fetched_at": "2026-12-09T02:16:22Z",
+  "played_at": "2026-12-08T17:47:09.419Z",
   "track": {
-    "id": "3HMCOtCFnWfdVVpBDofo81",
-    "name": "Sisters of the Night Watch",
+    "id": "22tEClKxhwI4tZERopp1M4",
+    "name": "Only Daughter",
     "artists": [
       {
         "id": "3oXddLOOjkoUuC2sX1RMdr",
@@ -27,10 +27,10 @@
       "release_date": "2025-05-09",
       "image": "https://i.scdn.co/image/ab67616d0000b273e1917e26e66f38eac61be589"
     },
-    "duration_ms": 276177,
+    "duration_ms": 272056,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/3HMCOtCFnWfdVVpBDofo81"
+      "spotify": "https://open.spotify.com/track/22tEClKxhwI4tZERopp1M4"
     }
   }
 }
