@@ -2885,5 +2885,388 @@
       "christian bluegrass"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T02:52:38Z",
+    "track_id": "6VWqR8xIVeWkHjSbaPJ3bP",
+    "name": "Find My Way to You",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T02:55:32Z",
+    "track_id": "6VWqR8xIVeWkHjSbaPJ3bP",
+    "name": "Find My Way to You",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T02:56:40Z",
+    "track_id": "43YRZel4Zdi15gaSY03fWr",
+    "name": "Strawberry Moonrise",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T03:02:01Z",
+    "track_id": "6cM1GPJHRHPgJX1ioFr1Mb",
+    "name": "Rhododendron",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T03:05:30Z",
+    "track_id": "4JbfV7dq4r55Rfom9oRDR3",
+    "name": "Morning",
+    "artists": [
+      "Sarah Jarosz"
+    ],
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T03:08:43Z",
+    "track_id": "7jb1ZSirsHV1H2cLTNbqDX",
+    "name": "Crossing Muddy Waters",
+    "artists": [
+      "I'm With Her",
+      "Sara Watkins",
+      "Sarah Jarosz",
+      "Aoife O'Donovan"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": {
+      "acousticness": 0.907,
+      "danceability": 0.596,
+      "energy": 0.256,
+      "instrumentalness": 8.43e-06,
+      "liveness": 0.118,
+      "loudness": -9.947,
+      "source": "reccobeats",
+      "speechiness": 0.0294,
+      "tempo": 115.187,
+      "valence": 0.342
+    }
+  },
+  {
+    "logged_at": "2026-12-09T03:10:52Z",
+    "track_id": "7jb1ZSirsHV1H2cLTNbqDX",
+    "name": "Crossing Muddy Waters",
+    "artists": [
+      "I'm With Her",
+      "Sara Watkins",
+      "Sarah Jarosz",
+      "Aoife O'Donovan"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": {
+      "acousticness": 0.907,
+      "danceability": 0.596,
+      "energy": 0.256,
+      "instrumentalness": 8.43e-06,
+      "liveness": 0.118,
+      "loudness": -9.947,
+      "source": "reccobeats",
+      "speechiness": 0.0294,
+      "tempo": 115.187,
+      "valence": 0.342
+    }
+  },
+  {
+    "logged_at": "2026-12-09T03:19:29Z",
+    "track_id": "7EktFnYFX5LsuLwMRkDZ6B",
+    "name": "The Obvious Child - Nashville",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T05:09:35Z",
+    "track_id": "19vl2RpPformAEGBrSHSb3",
+    "name": "Pangaea",
+    "artists": [
+      "I'm With Her"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.0968,
+      "danceability": 0.403,
+      "valence": 0.184,
+      "acousticness": 0.961,
+      "instrumentalness": 4.46e-05,
+      "speechiness": 0.0406,
+      "tempo": 140.848,
+      "liveness": 0.0922,
+      "loudness": -16.626,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:12:26Z",
+    "track_id": "19vl2RpPformAEGBrSHSb3",
+    "name": "Pangaea",
+    "artists": [
+      "I'm With Her"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.0968,
+      "danceability": 0.403,
+      "valence": 0.184,
+      "acousticness": 0.961,
+      "instrumentalness": 4.46e-05,
+      "speechiness": 0.0406,
+      "tempo": 140.848,
+      "liveness": 0.0922,
+      "loudness": -16.626,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:18:34Z",
+    "track_id": "6XXbpTUsjMo3yTmEq7HPU2",
+    "name": "Close It Down",
+    "artists": [
+      "I'm With Her"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.0345,
+      "danceability": 0.408,
+      "valence": 0.209,
+      "acousticness": 0.981,
+      "instrumentalness": 1.59e-06,
+      "speechiness": 0.0341,
+      "tempo": 89.503,
+      "liveness": 0.0913,
+      "loudness": -16.136,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:21:10Z",
+    "track_id": "25uT0EtNWSKjICEjTQjZDT",
+    "name": "Early Morning Light",
+    "artists": [
+      "Sarah Jarosz"
+    ],
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.0421,
+      "danceability": 0.606,
+      "valence": 0.412,
+      "acousticness": 0.913,
+      "instrumentalness": 1.37e-06,
+      "speechiness": 0.0352,
+      "tempo": 91.485,
+      "liveness": 0.108,
+      "loudness": -11.129,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:25:28Z",
+    "track_id": "7zW1oZZy5m8zpJZfRfwGKv",
+    "name": "Ancient Light",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-09T05:30:59Z",
+    "track_id": "7cZoZhlp2u1o7oaI4sLTIc",
+    "name": "Jacqueline",
+    "artists": [
+      "Sarah Jarosz"
+    ],
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.0924,
+      "danceability": 0.475,
+      "valence": 0.206,
+      "acousticness": 0.819,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0311,
+      "tempo": 93.834,
+      "liveness": 0.111,
+      "loudness": -10.283,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:34:14Z",
+    "track_id": "1UeD3GhVTK0BtUhDVxdg9Q",
+    "name": "I-89",
+    "artists": [
+      "I'm With Her"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.329,
+      "danceability": 0.451,
+      "valence": 0.271,
+      "acousticness": 0.919,
+      "instrumentalness": 5.96e-05,
+      "speechiness": 0.0398,
+      "tempo": 170.338,
+      "liveness": 0.111,
+      "loudness": -11.482,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-09T05:39:36Z",
+    "track_id": "2SYZVSHVz8tpnjjnM5ZsZs",
+    "name": "Green Lights - Recorded At Spotify Studios NYC",
+    "artists": [
+      "Sarah Jarosz"
+    ],
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.256,
+      "danceability": 0.489,
+      "valence": 0.231,
+      "acousticness": 0.769,
+      "instrumentalness": 2.38e-06,
+      "speechiness": 0.0303,
+      "tempo": 135.859,
+      "liveness": 0.363,
+      "loudness": -10.47,
+      "source": "reccobeats"
+    }
   }
 ]

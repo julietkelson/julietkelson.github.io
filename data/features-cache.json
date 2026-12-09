@@ -756,6 +756,21 @@
       "valence": 0.847
     }
   },
+  "19vl2RpPformAEGBrSHSb3": {
+    "cached_at": "2026-12-09T15:04:41Z",
+    "features": {
+      "acousticness": 0.961,
+      "danceability": 0.403,
+      "energy": 0.0968,
+      "instrumentalness": 4.46e-05,
+      "liveness": 0.0922,
+      "loudness": -16.626,
+      "source": "reccobeats",
+      "speechiness": 0.0406,
+      "tempo": 140.848,
+      "valence": 0.184
+    }
+  },
   "19woxaSpjOefa2JnAOoqW5": {
     "cached_at": "2026-08-18T23:55:02Z",
     "features": {
@@ -1011,6 +1026,21 @@
       "speechiness": 0.11,
       "tempo": 144.901,
       "valence": 0.697
+    }
+  },
+  "1UeD3GhVTK0BtUhDVxdg9Q": {
+    "cached_at": "2026-12-09T15:04:46Z",
+    "features": {
+      "acousticness": 0.919,
+      "danceability": 0.451,
+      "energy": 0.329,
+      "instrumentalness": 5.96e-05,
+      "liveness": 0.111,
+      "loudness": -11.482,
+      "source": "reccobeats",
+      "speechiness": 0.0398,
+      "tempo": 170.338,
+      "valence": 0.271
     }
   },
   "1WtpAiYcPRWD5IZFJRe8to": {
@@ -1300,6 +1330,21 @@
       "valence": 0.581
     }
   },
+  "25uT0EtNWSKjICEjTQjZDT": {
+    "cached_at": "2026-12-09T15:04:43Z",
+    "features": {
+      "acousticness": 0.913,
+      "danceability": 0.606,
+      "energy": 0.0421,
+      "instrumentalness": 1.37e-06,
+      "liveness": 0.108,
+      "loudness": -11.129,
+      "source": "reccobeats",
+      "speechiness": 0.0352,
+      "tempo": 91.485,
+      "valence": 0.412
+    }
+  },
   "26YQR6Y0lA0YTJqC3UkmU2": {
     "cached_at": "2026-10-15T14:24:02Z",
     "features": {
@@ -1501,6 +1546,21 @@
       "speechiness": 0.0599,
       "tempo": 171.77,
       "valence": 0.485
+    }
+  },
+  "2SYZVSHVz8tpnjjnM5ZsZs": {
+    "cached_at": "2026-12-09T15:04:47Z",
+    "features": {
+      "acousticness": 0.769,
+      "danceability": 0.489,
+      "energy": 0.256,
+      "instrumentalness": 2.38e-06,
+      "liveness": 0.363,
+      "loudness": -10.47,
+      "source": "reccobeats",
+      "speechiness": 0.0303,
+      "tempo": 135.859,
+      "valence": 0.231
     }
   },
   "2T62OuUfnOBgQAt6T7uh0b": {
@@ -2450,6 +2510,10 @@
       "valence": 0.446
     }
   },
+  "43YRZel4Zdi15gaSY03fWr": {
+    "cached_at": "2026-12-09T15:04:34Z",
+    "features": null
+  },
   "43thKZxOf40xZaJlzaZX9T": {
     "cached_at": "2026-08-20T18:17:14Z",
     "features": {
@@ -2580,6 +2644,10 @@
   },
   "4Ifo2hIVdDMpYJsJxenA97": {
     "cached_at": "2026-11-23T21:29:11Z",
+    "features": null
+  },
+  "4JbfV7dq4r55Rfom9oRDR3": {
+    "cached_at": "2026-12-09T15:04:37Z",
     "features": null
   },
   "4P7vQfLr40vxU43x5iEn76": {
@@ -3808,6 +3876,21 @@
     "cached_at": "2026-11-23T21:29:06Z",
     "features": null
   },
+  "6XXbpTUsjMo3yTmEq7HPU2": {
+    "cached_at": "2026-12-09T15:04:42Z",
+    "features": {
+      "acousticness": 0.981,
+      "danceability": 0.408,
+      "energy": 0.0345,
+      "instrumentalness": 1.59e-06,
+      "liveness": 0.0913,
+      "loudness": -16.136,
+      "source": "reccobeats",
+      "speechiness": 0.0341,
+      "tempo": 89.503,
+      "valence": 0.209
+    }
+  },
   "6YVajR33kCWLhWpMVD8AGD": {
     "cached_at": "2026-07-17T18:18:55Z",
     "features": {
@@ -3837,6 +3920,10 @@
       "tempo": 104.065,
       "valence": 0.584
     }
+  },
+  "6cM1GPJHRHPgJX1ioFr1Mb": {
+    "cached_at": "2026-12-09T15:04:36Z",
+    "features": null
   },
   "6dq1m5FVa4RC9TajuC4i3q": {
     "cached_at": "2026-11-16T23:03:23Z",
@@ -4163,6 +4250,10 @@
       "valence": 0.629
     }
   },
+  "7EktFnYFX5LsuLwMRkDZ6B": {
+    "cached_at": "2026-12-09T15:04:39Z",
+    "features": null
+  },
   "7G7tgVYORlDuVprcYHuFJh": {
     "cached_at": "2026-10-25T19:19:37Z",
     "features": {
@@ -4238,6 +4329,21 @@
   "7cTzYcZZyEbPRgJQ22jwCL": {
     "cached_at": "2026-11-16T23:03:58Z",
     "features": null
+  },
+  "7cZoZhlp2u1o7oaI4sLTIc": {
+    "cached_at": "2026-12-09T15:04:45Z",
+    "features": {
+      "acousticness": 0.819,
+      "danceability": 0.475,
+      "energy": 0.0924,
+      "instrumentalness": 0.0,
+      "liveness": 0.111,
+      "loudness": -10.283,
+      "source": "reccobeats",
+      "speechiness": 0.0311,
+      "tempo": 93.834,
+      "valence": 0.206
+    }
   },
   "7cxx9MAzxJvYNHbV1jMh6K": {
     "cached_at": "2026-11-16T23:03:33Z",
