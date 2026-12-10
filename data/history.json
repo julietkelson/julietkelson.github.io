@@ -3268,5 +3268,30 @@
       "loudness": -10.47,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-12-09T20:42:54Z",
+    "track_id": "5d8OAW7clgESJAo64wmG48",
+    "name": "Useless Desires",
+    "artists": [
+      "Patty Griffin"
+    ],
+    "genres": [
+      "americana",
+      "folk",
+      "alt country"
+    ],
+    "audio_features": {
+      "energy": 0.562,
+      "danceability": 0.394,
+      "valence": 0.504,
+      "acousticness": 0.355,
+      "instrumentalness": 1.23e-06,
+      "speechiness": 0.0298,
+      "tempo": 78.164,
+      "liveness": 0.0841,
+      "loudness": -6.23,
+      "source": "reccobeats"
+    }
   }
 ]

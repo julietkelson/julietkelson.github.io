@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-09T15:04:47Z",
-  "played_at": "2026-12-09T05:39:36.658Z",
+  "fetched_at": "2026-12-10T05:40:12Z",
+  "played_at": "2026-12-09T20:42:54.795Z",
   "track": {
-    "id": "2SYZVSHVz8tpnjjnM5ZsZs",
-    "name": "Green Lights - Recorded At Spotify Studios NYC",
+    "id": "5d8OAW7clgESJAo64wmG48",
+    "name": "Useless Desires",
     "artists": [
       {
-        "id": "6nFBonVf7Lqaj05R0v5VGJ",
-        "name": "Sarah Jarosz"
+        "id": "7tNLRmiAN8hpmFrbIHiHsy",
+        "name": "Patty Griffin"
       }
     ],
     "album": {
-      "name": "Spotify Singles",
-      "release_date": "2017-07-19",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734d18e12390d6bdf8a04c7087"
+      "name": "Impossible Dream",
+      "release_date": "2004-04-20",
+      "image": "https://i.scdn.co/image/ab67616d0000b27312b6e31ee58ef9432d596a86"
     },
-    "duration_ms": 214564,
+    "duration_ms": 350400,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/2SYZVSHVz8tpnjjnM5ZsZs"
+      "spotify": "https://open.spotify.com/track/5d8OAW7clgESJAo64wmG48"
     }
   }
 }
