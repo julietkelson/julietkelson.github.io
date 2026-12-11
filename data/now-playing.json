@@ -1,24 +1,36 @@
 {
-  "fetched_at": "2026-12-10T21:23:17Z",
-  "played_at": "2026-12-09T20:42:54.795Z",
+  "fetched_at": "2026-12-11T11:00:19Z",
+  "played_at": "2026-12-11T02:15:46.512Z",
   "track": {
-    "id": "5d8OAW7clgESJAo64wmG48",
-    "name": "Useless Desires",
+    "id": "7EktFnYFX5LsuLwMRkDZ6B",
+    "name": "The Obvious Child - Nashville",
     "artists": [
       {
-        "id": "7tNLRmiAN8hpmFrbIHiHsy",
-        "name": "Patty Griffin"
+        "id": "3oXddLOOjkoUuC2sX1RMdr",
+        "name": "I'm With Her"
+      },
+      {
+        "id": "6nFBonVf7Lqaj05R0v5VGJ",
+        "name": "Sarah Jarosz"
+      },
+      {
+        "id": "1f3ubTd6eyxuy30ddDJQQa",
+        "name": "Aoife O'Donovan"
+      },
+      {
+        "id": "1FDE7zZ6jmP8HHb9ej3mek",
+        "name": "Sara Watkins"
       }
     ],
     "album": {
-      "name": "Impossible Dream",
-      "release_date": "2004-04-20",
-      "image": "https://i.scdn.co/image/ab67616d0000b27312b6e31ee58ef9432d596a86"
+      "name": "Sing Me Alive",
+      "release_date": "2026-04-17",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737fcd70bf3a8aec9d7a6e1395"
     },
-    "duration_ms": 350400,
+    "duration_ms": 340699,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/5d8OAW7clgESJAo64wmG48"
+      "spotify": "https://open.spotify.com/track/7EktFnYFX5LsuLwMRkDZ6B"
     }
   }
 }
