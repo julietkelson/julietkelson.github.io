@@ -3453,5 +3453,135 @@
       "christian bluegrass"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-11T18:15:23Z",
+    "track_id": "5OXMhf0qRqNiortRV3xVeU",
+    "name": "Lawman",
+    "artists": [
+      "Gillian Welch",
+      "David Rawlings"
+    ],
+    "genres": [
+      "americana",
+      "bluegrass",
+      "alt country",
+      "folk",
+      "southern gothic",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-11T23:29:14Z",
+    "track_id": "7FOOov7sp97M0q4UBX3NSA",
+    "name": "Someone to Follow",
+    "artists": [
+      "Aoife O'Donovan"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.376,
+      "danceability": 0.36,
+      "valence": 0.582,
+      "acousticness": 0.741,
+      "instrumentalness": 0.0453,
+      "speechiness": 0.0367,
+      "tempo": 117.296,
+      "liveness": 0.0716,
+      "loudness": -12.183,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-11T23:29:18Z",
+    "track_id": "7FOOov7sp97M0q4UBX3NSA",
+    "name": "Someone to Follow",
+    "artists": [
+      "Aoife O'Donovan"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.376,
+      "danceability": 0.36,
+      "valence": 0.582,
+      "acousticness": 0.741,
+      "instrumentalness": 0.0453,
+      "speechiness": 0.0367,
+      "tempo": 117.296,
+      "liveness": 0.0716,
+      "loudness": -12.183,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-11T23:34:46Z",
+    "track_id": "7zW1oZZy5m8zpJZfRfwGKv",
+    "name": "Ancient Light",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-11T23:38:21Z",
+    "track_id": "6OIvQ2YzNJ2tckkVkUqieI",
+    "name": "Wild and Clear and Blue",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-11T23:52:24Z",
+    "track_id": "0ibBadspuQhfh5xHbQmLhX",
+    "name": "Different Rocks, Different Hills",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
   }
 ]

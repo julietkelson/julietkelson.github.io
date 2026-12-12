@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T11:00:19Z",
-  "played_at": "2026-12-11T02:15:46.512Z",
+  "fetched_at": "2026-12-12T04:05:48Z",
+  "played_at": "2026-12-11T23:52:24.024Z",
   "track": {
-    "id": "7EktFnYFX5LsuLwMRkDZ6B",
-    "name": "The Obvious Child - Nashville",
+    "id": "0ibBadspuQhfh5xHbQmLhX",
+    "name": "Different Rocks, Different Hills",
     "artists": [
       {
         "id": "3oXddLOOjkoUuC2sX1RMdr",
@@ -23,14 +23,14 @@
       }
     ],
     "album": {
-      "name": "Sing Me Alive",
-      "release_date": "2026-04-17",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737fcd70bf3a8aec9d7a6e1395"
+      "name": "Wild and Clear and Blue",
+      "release_date": "2025-05-09",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e1917e26e66f38eac61be589"
     },
-    "duration_ms": 340699,
+    "duration_ms": 221139,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/7EktFnYFX5LsuLwMRkDZ6B"
+      "spotify": "https://open.spotify.com/track/0ibBadspuQhfh5xHbQmLhX"
     }
   }
 }
