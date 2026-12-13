@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T19:32:18Z",
+  "generated_at": "2026-12-13T08:09:01Z",
   "window": {
-    "plays_used": 210,
+    "plays_used": 208,
     "plays_with_features": 72
   },
   "totals": {
-    "plays": 210,
+    "plays": 208,
     "unique_artists": 24
   },
   "audio_features_mean": {
@@ -20,23 +20,23 @@
   "top_genres": [
     {
       "name": "americana",
-      "count": 55
+      "count": 56
     },
     {
       "name": "folk",
-      "count": 55
+      "count": 56
     },
     {
       "name": "bluegrass",
-      "count": 54
+      "count": 55
     },
     {
       "name": "christian bluegrass",
-      "count": 44
+      "count": 45
     },
     {
       "name": "newgrass",
-      "count": 42
+      "count": 43
     }
   ],
   "daily_series": [
