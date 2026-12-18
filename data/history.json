@@ -3141,5 +3141,42 @@
       "christian bluegrass"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T19:53:09Z",
+    "track_id": "2Tnu7HHMOttl9a2wlf1lI2",
+    "name": "Radio Cure - 2022 Remaster",
+    "artists": [
+      "Wilco"
+    ],
+    "genres": [
+      "alt country",
+      "americana",
+      "indie rock"
+    ],
+    "audio_features": {
+      "energy": 0.203,
+      "danceability": 0.484,
+      "valence": 0.161,
+      "acousticness": 0.471,
+      "instrumentalness": 0.0429,
+      "speechiness": 0.0342,
+      "tempo": 79.053,
+      "liveness": 0.111,
+      "loudness": -14.7,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-18T19:56:53Z",
+    "track_id": "38VFi0ScbPbGKVsMkkiUxG",
+    "name": "Lilacs",
+    "artists": [
+      "Waxahatchee"
+    ],
+    "genres": [
+      "alt country"
+    ],
+    "audio_features": null
   }
 ]

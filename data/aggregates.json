@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-18T15:29:32Z",
+  "generated_at": "2026-12-18T19:59:31Z",
   "window": {
-    "plays_used": 169,
-    "plays_with_features": 72
+    "plays_used": 171,
+    "plays_with_features": 73
   },
   "totals": {
-    "plays": 169,
-    "unique_artists": 24
+    "plays": 171,
+    "unique_artists": 26
   },
   "audio_features_mean": {
-    "energy": 0.3278,
-    "danceability": 0.4634,
-    "valence": 0.4062,
-    "acousticness": 0.7248,
-    "instrumentalness": 0.2828,
-    "speechiness": 0.0429
+    "energy": 0.3261,
+    "danceability": 0.4637,
+    "valence": 0.4028,
+    "acousticness": 0.7214,
+    "instrumentalness": 0.2795,
+    "speechiness": 0.0428
   },
-  "tempo_mean_bpm": 114.59,
+  "tempo_mean_bpm": 114.1,
   "top_genres": [
     {
       "name": "americana",
-      "count": 56
+      "count": 57
     },
     {
       "name": "folk",
@@ -105,6 +105,12 @@
       "energy": 0.376,
       "valence": 0.582,
       "plays": 7
+    },
+    {
+      "date": "2026-12-18",
+      "energy": 0.203,
+      "valence": 0.161,
+      "plays": 2
     }
   ]
 }
