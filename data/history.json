@@ -3178,5 +3178,198 @@
       "alt country"
     ],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T20:00:24Z",
+    "track_id": "5xxHfQuaXGEBHtsGbSXwI7",
+    "name": "White Roses",
+    "artists": [
+      "Flyte",
+      "The Staves"
+    ],
+    "genres": [
+      "indie folk"
+    ],
+    "audio_features": {
+      "energy": 0.633,
+      "danceability": 0.53,
+      "valence": 0.605,
+      "acousticness": 0.391,
+      "instrumentalness": 0.0152,
+      "speechiness": 0.0283,
+      "tempo": 140.186,
+      "liveness": 0.142,
+      "loudness": -7.078,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-18T20:04:29Z",
+    "track_id": "6OIvQ2YzNJ2tckkVkUqieI",
+    "name": "Wild and Clear and Blue",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T20:09:24Z",
+    "track_id": "1bGpROfFNbwltgmlaPpmEV",
+    "name": "I Did It For Love",
+    "artists": [
+      "The Lone Bellow"
+    ],
+    "genres": [
+      "americana"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T20:13:05Z",
+    "track_id": "5ILmJ41lSsul2zSmJnqvAy",
+    "name": "Lovebug",
+    "artists": [
+      "Jonas Brothers"
+    ],
+    "genres": [],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T20:16:38Z",
+    "track_id": "4DQFYIY3Dg3LwpSAEFWoi2",
+    "name": "Passengers",
+    "artists": [
+      "Aoife O'Donovan",
+      "Madison Cunningham"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "folk"
+    ],
+    "audio_features": {
+      "energy": 0.351,
+      "danceability": 0.625,
+      "valence": 0.434,
+      "acousticness": 0.586,
+      "instrumentalness": 0.158,
+      "speechiness": 0.0317,
+      "tempo": 132.915,
+      "liveness": 0.117,
+      "loudness": -15.803,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-18T20:20:15Z",
+    "track_id": "1yjY7rpaAQvKwpdUliHx0d",
+    "name": "Still into You",
+    "artists": [
+      "Paramore"
+    ],
+    "genres": [
+      "pop punk",
+      "emo"
+    ],
+    "audio_features": {
+      "acousticness": 0.0098,
+      "danceability": 0.602,
+      "energy": 0.923,
+      "instrumentalness": 0.0,
+      "liveness": 0.0561,
+      "loudness": -3.763,
+      "source": "reccobeats",
+      "speechiness": 0.044,
+      "tempo": 136.01,
+      "valence": 0.765
+    }
+  },
+  {
+    "logged_at": "2026-12-18T20:24:47Z",
+    "track_id": "3ZpQiJ78LKINrW9SQTgbXd",
+    "name": "All I Wanna Do",
+    "artists": [
+      "Sheryl Crow"
+    ],
+    "genres": [],
+    "audio_features": {
+      "acousticness": 0.107,
+      "danceability": 0.82,
+      "energy": 0.528,
+      "instrumentalness": 0.0188,
+      "liveness": 0.257,
+      "loudness": -11.18,
+      "source": "reccobeats",
+      "speechiness": 0.032,
+      "tempo": 120.089,
+      "valence": 0.926
+    }
+  },
+  {
+    "logged_at": "2026-12-18T20:28:08Z",
+    "track_id": "6VWqR8xIVeWkHjSbaPJ3bP",
+    "name": "Find My Way to You",
+    "artists": [
+      "I'm With Her",
+      "Sarah Jarosz",
+      "Aoife O'Donovan",
+      "Sara Watkins"
+    ],
+    "genres": [
+      "newgrass",
+      "bluegrass",
+      "americana",
+      "indie folk",
+      "folk",
+      "christian bluegrass"
+    ],
+    "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-18T20:31:18Z",
+    "track_id": "76RAlQcfuQknnQFruYDj6Q",
+    "name": "Bones",
+    "artists": [
+      "Radiohead"
+    ],
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "audio_features": {
+      "acousticness": 0.00154,
+      "danceability": 0.336,
+      "energy": 0.705,
+      "instrumentalness": 0.606,
+      "liveness": 0.168,
+      "loudness": -8.284,
+      "source": "reccobeats",
+      "speechiness": 0.0519,
+      "tempo": 101.473,
+      "valence": 0.419
+    }
+  },
+  {
+    "logged_at": "2026-12-18T20:32:13Z",
+    "track_id": "038YO2kxZ6AC4k1MTnIDgP",
+    "name": "Hazel Eyed Lover in Patagonia",
+    "artists": [
+      "Abigayle Oakley",
+      "jed and the valentine"
+    ],
+    "genres": [],
+    "audio_features": null
   }
 ]
