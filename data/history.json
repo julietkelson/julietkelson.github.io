@@ -3396,5 +3396,28 @@
       "loudness": -11.359,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-12-19T17:51:24Z",
+    "track_id": "65GbQI9VDTs7vo6MJL2iJA",
+    "name": "Coming Home",
+    "artists": [
+      "Leon Bridges"
+    ],
+    "genres": [
+      "retro soul"
+    ],
+    "audio_features": {
+      "energy": 0.465,
+      "danceability": 0.424,
+      "valence": 0.462,
+      "acousticness": 0.461,
+      "instrumentalness": 5.52e-05,
+      "speechiness": 0.0297,
+      "tempo": 112.418,
+      "liveness": 0.154,
+      "loudness": -6.595,
+      "source": "reccobeats"
+    }
   }
 ]

@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-19T14:37:38Z",
-  "played_at": "2026-12-19T01:03:25.284Z",
+  "fetched_at": "2026-12-19T18:50:16Z",
+  "played_at": "2026-12-19T17:51:24.953Z",
   "track": {
-    "id": "1zhXl2LTEGVuZ0gh6TKtXY",
-    "name": "Having A Party",
+    "id": "65GbQI9VDTs7vo6MJL2iJA",
+    "name": "Coming Home",
     "artists": [
       {
-        "id": "6hnWRPzGGKiapVX1UCdEAC",
-        "name": "Sam Cooke"
+        "id": "3qnGvpP8Yth1AqSBMqON5x",
+        "name": "Leon Bridges"
       }
     ],
     "album": {
-      "name": "The Man Who Invented Soul",
-      "release_date": "2000-09-26",
-      "image": "https://i.scdn.co/image/ab67616d0000b273cdea00c6905f588e1f72ccad"
+      "name": "Coming Home (Deluxe)",
+      "release_date": "2015-06-23",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733921e3e980d81e65f259cc78"
     },
-    "duration_ms": 325866,
+    "duration_ms": 206386,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/1zhXl2LTEGVuZ0gh6TKtXY"
+      "spotify": "https://open.spotify.com/track/65GbQI9VDTs7vo6MJL2iJA"
     }
   }
 }
