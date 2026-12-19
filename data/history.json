@@ -3371,5 +3371,30 @@
     ],
     "genres": [],
     "audio_features": null
+  },
+  {
+    "logged_at": "2026-12-19T01:03:25Z",
+    "track_id": "1zhXl2LTEGVuZ0gh6TKtXY",
+    "name": "Having A Party",
+    "artists": [
+      "Sam Cooke"
+    ],
+    "genres": [
+      "motown",
+      "soul",
+      "classic soul"
+    ],
+    "audio_features": {
+      "energy": 0.669,
+      "danceability": 0.547,
+      "valence": 0.617,
+      "acousticness": 0.669,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0419,
+      "tempo": 67.511,
+      "liveness": 0.833,
+      "loudness": -11.359,
+      "source": "reccobeats"
+    }
   }
 ]
