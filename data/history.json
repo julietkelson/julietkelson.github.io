@@ -3507,5 +3507,26 @@
       "loudness": -9.409,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-12-20T01:26:47Z",
+    "track_id": "4JAMbH9Pf8xU8Y3OS9OO43",
+    "name": "Fine",
+    "artists": [
+      "Kacey Musgraves"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.298,
+      "danceability": 0.423,
+      "valence": 0.172,
+      "acousticness": 0.881,
+      "instrumentalness": 1.73e-05,
+      "speechiness": 0.0412,
+      "tempo": 123.192,
+      "liveness": 0.104,
+      "loudness": -9.719,
+      "source": "reccobeats"
+    }
   }
 ]

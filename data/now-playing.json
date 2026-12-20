@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-20T15:53:09Z",
-  "played_at": "2026-12-20T01:12:23.715Z",
+  "fetched_at": "2026-12-20T19:46:04Z",
+  "played_at": "2026-12-20T01:26:47.590Z",
   "track": {
-    "id": "36Fxu8OfgUiUohixW29gTZ",
-    "name": "Cup Of Tea",
+    "id": "4JAMbH9Pf8xU8Y3OS9OO43",
+    "name": "Fine",
     "artists": [
       {
         "id": "70kkdajctXSbqSMJbQO424",
@@ -15,10 +15,10 @@
       "release_date": "2015-06-23",
       "image": "https://i.scdn.co/image/ab67616d0000b27300505d736b7a5bdd7a4a29e4"
     },
-    "duration_ms": 160026,
+    "duration_ms": 472946,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/36Fxu8OfgUiUohixW29gTZ"
+      "spotify": "https://open.spotify.com/track/4JAMbH9Pf8xU8Y3OS9OO43"
     }
   }
 }

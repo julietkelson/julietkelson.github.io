@@ -2649,6 +2649,21 @@
     "cached_at": "2026-11-23T21:29:11Z",
     "features": null
   },
+  "4JAMbH9Pf8xU8Y3OS9OO43": {
+    "cached_at": "2026-12-20T19:46:04Z",
+    "features": {
+      "acousticness": 0.881,
+      "danceability": 0.423,
+      "energy": 0.298,
+      "instrumentalness": 1.73e-05,
+      "liveness": 0.104,
+      "loudness": -9.719,
+      "source": "reccobeats",
+      "speechiness": 0.0412,
+      "tempo": 123.192,
+      "valence": 0.172
+    }
+  },
   "4JbfV7dq4r55Rfom9oRDR3": {
     "cached_at": "2026-12-09T15:04:37Z",
     "features": null
