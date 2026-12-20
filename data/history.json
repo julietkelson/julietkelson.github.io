@@ -3419,5 +3419,93 @@
       "loudness": -6.595,
       "source": "reccobeats"
     }
+  },
+  {
+    "logged_at": "2026-12-19T17:53:54Z",
+    "track_id": "3M8FzayQWtkvOhqMn2V4T2",
+    "name": "Lean on Me",
+    "artists": [
+      "Bill Withers"
+    ],
+    "genres": [
+      "soul",
+      "classic soul",
+      "motown"
+    ],
+    "audio_features": {
+      "energy": 0.22,
+      "danceability": 0.619,
+      "valence": 0.426,
+      "acousticness": 0.782,
+      "instrumentalness": 1.19e-05,
+      "speechiness": 0.0672,
+      "tempo": 75.143,
+      "liveness": 0.124,
+      "loudness": -13.843,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-20T01:00:30Z",
+    "track_id": "78eJbonprYfP4OU9Tjo64Z",
+    "name": "High Time",
+    "artists": [
+      "Kacey Musgraves"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.546,
+      "danceability": 0.65,
+      "valence": 0.467,
+      "acousticness": 0.26,
+      "instrumentalness": 9.3e-06,
+      "speechiness": 0.0308,
+      "tempo": 119.892,
+      "liveness": 0.186,
+      "loudness": -6.974,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-20T01:03:46Z",
+    "track_id": "4WW9GTaT71L3hJEIbdmzb4",
+    "name": "This Town",
+    "artists": [
+      "Kacey Musgraves"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.48,
+      "danceability": 0.646,
+      "valence": 0.68,
+      "acousticness": 0.555,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0554,
+      "tempo": 79.977,
+      "liveness": 0.359,
+      "loudness": -8.188,
+      "source": "reccobeats"
+    }
+  },
+  {
+    "logged_at": "2026-12-20T01:12:23Z",
+    "track_id": "36Fxu8OfgUiUohixW29gTZ",
+    "name": "Cup Of Tea",
+    "artists": [
+      "Kacey Musgraves"
+    ],
+    "genres": [],
+    "audio_features": {
+      "energy": 0.501,
+      "danceability": 0.646,
+      "valence": 0.607,
+      "acousticness": 0.422,
+      "instrumentalness": 0.000164,
+      "speechiness": 0.0335,
+      "tempo": 114.948,
+      "liveness": 0.132,
+      "loudness": -9.409,
+      "source": "reccobeats"
+    }
   }
 ]

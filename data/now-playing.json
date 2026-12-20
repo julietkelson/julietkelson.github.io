@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-20T00:10:31Z",
-  "played_at": "2026-12-19T17:51:24.953Z",
+  "fetched_at": "2026-12-20T05:04:12Z",
+  "played_at": "2026-12-20T01:12:23.715Z",
   "track": {
-    "id": "65GbQI9VDTs7vo6MJL2iJA",
-    "name": "Coming Home",
+    "id": "36Fxu8OfgUiUohixW29gTZ",
+    "name": "Cup Of Tea",
     "artists": [
       {
-        "id": "3qnGvpP8Yth1AqSBMqON5x",
-        "name": "Leon Bridges"
+        "id": "70kkdajctXSbqSMJbQO424",
+        "name": "Kacey Musgraves"
       }
     ],
     "album": {
-      "name": "Coming Home (Deluxe)",
+      "name": "Pageant Material",
       "release_date": "2015-06-23",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733921e3e980d81e65f259cc78"
+      "image": "https://i.scdn.co/image/ab67616d0000b27300505d736b7a5bdd7a4a29e4"
     },
-    "duration_ms": 206386,
+    "duration_ms": 160026,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/65GbQI9VDTs7vo6MJL2iJA"
+      "spotify": "https://open.spotify.com/track/36Fxu8OfgUiUohixW29gTZ"
     }
   }
 }
