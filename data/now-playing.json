@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-21T17:49:18Z",
-  "played_at": "2026-12-20T01:26:47.590Z",
+  "fetched_at": "2026-12-21T23:50:41Z",
+  "played_at": "2026-12-21T23:17:33.664Z",
   "track": {
-    "id": "4JAMbH9Pf8xU8Y3OS9OO43",
-    "name": "Fine",
+    "id": "33RJ3P6wc0B0FIyDalhNTv",
+    "name": "Here We Go Again",
     "artists": [
       {
-        "id": "70kkdajctXSbqSMJbQO424",
-        "name": "Kacey Musgraves"
+        "id": "6S2OmqARrzebs0tKUEyXyp",
+        "name": "Demi Lovato"
       }
     ],
     "album": {
-      "name": "Pageant Material",
-      "release_date": "2015-06-23",
-      "image": "https://i.scdn.co/image/ab67616d0000b27300505d736b7a5bdd7a4a29e4"
+      "name": "Here We Go Again",
+      "release_date": "2009-01-01",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bf75b0e371d96b9231e350ad"
     },
-    "duration_ms": 472946,
+    "duration_ms": 226253,
     "explicit": false,
     "external_urls": {
-      "spotify": "https://open.spotify.com/track/4JAMbH9Pf8xU8Y3OS9OO43"
+      "spotify": "https://open.spotify.com/track/33RJ3P6wc0B0FIyDalhNTv"
     }
   }
 }
