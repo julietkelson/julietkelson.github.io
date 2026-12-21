@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T01:49:23Z",
+  "generated_at": "2026-12-21T07:58:20Z",
   "window": {
-    "plays_used": 185,
+    "plays_used": 152,
     "plays_with_features": 85
   },
   "totals": {
-    "plays": 185,
+    "plays": 152,
     "unique_artists": 38
   },
   "audio_features_mean": {
