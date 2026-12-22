@@ -3289,5 +3289,15 @@
       "tempo": 142.043,
       "valence": 0.672
     }
+  },
+  {
+    "logged_at": "2026-12-21T23:18:39Z",
+    "track_id": "1t8ngPbAAoGTFiqOKV7df3",
+    "name": "Rose Garden",
+    "artists": [
+      "Nick Jonas & The Administration"
+    ],
+    "genres": [],
+    "audio_features": null
   }
 ]
