@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T03:26:22Z",
+  "generated_at": "2026-12-28T12:13:41Z",
   "window": {
-    "plays_used": 166,
-    "plays_with_features": 97
+    "plays_used": 165,
+    "plays_with_features": 96
   },
   "totals": {
-    "plays": 166,
-    "unique_artists": 46
+    "plays": 165,
+    "unique_artists": 44
   },
   "audio_features_mean": {
-    "energy": 0.3908,
-    "danceability": 0.4957,
-    "valence": 0.4451,
-    "acousticness": 0.6053,
-    "instrumentalness": 0.2305,
-    "speechiness": 0.0434
+    "energy": 0.3917,
+    "danceability": 0.4912,
+    "valence": 0.4415,
+    "acousticness": 0.6064,
+    "instrumentalness": 0.2255,
+    "speechiness": 0.0432
   },
   "tempo_mean_bpm": 114.72,
   "top_genres": [
@@ -42,9 +42,9 @@
   "daily_series": [
     {
       "date": "2026-11-28",
-      "energy": 0.5675,
-      "valence": 0.6145,
-      "plays": 2
+      "energy": 0.825,
+      "valence": 0.446,
+      "plays": 1
     },
     {
       "date": "2026-11-29",
