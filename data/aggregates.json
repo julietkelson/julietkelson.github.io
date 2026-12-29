@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-28T22:38:10Z",
+  "generated_at": "2026-12-29T04:24:49Z",
   "window": {
-    "plays_used": 165,
-    "plays_with_features": 96
+    "plays_used": 163,
+    "plays_with_features": 94
   },
   "totals": {
-    "plays": 165,
+    "plays": 163,
     "unique_artists": 44
   },
   "audio_features_mean": {
-    "energy": 0.3917,
-    "danceability": 0.4912,
-    "valence": 0.4415,
-    "acousticness": 0.6064,
-    "instrumentalness": 0.2255,
-    "speechiness": 0.0432
+    "energy": 0.3817,
+    "danceability": 0.4872,
+    "valence": 0.4394,
+    "acousticness": 0.6188,
+    "instrumentalness": 0.2303,
+    "speechiness": 0.043
   },
-  "tempo_mean_bpm": 114.72,
+  "tempo_mean_bpm": 114.81,
   "top_genres": [
     {
       "name": "americana",
@@ -40,18 +40,6 @@
     }
   ],
   "daily_series": [
-    {
-      "date": "2026-11-28",
-      "energy": 0.825,
-      "valence": 0.446,
-      "plays": 1
-    },
-    {
-      "date": "2026-11-29",
-      "energy": 0.894,
-      "valence": 0.643,
-      "plays": 1
-    },
     {
       "date": "2026-11-30",
       "energy": 0.2364,
