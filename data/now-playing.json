@@ -1,24 +1,13 @@
 {
-  "fetched_at": "2027-01-01T20:25:40Z",
-  "played_at": "2026-12-25T21:25:10.209Z",
+  "fetched_at": "2027-01-02T01:28:30Z",
+  "played_at": "2026-12-25T21:25:10Z",
   "track": {
     "id": "19Ym5Sg0YyOCa6ao21bdoG",
     "name": "Gypsy",
     "artists": [
       {
-        "id": "08GQAI4eElDnROBrJRGE0X",
         "name": "Fleetwood Mac"
       }
-    ],
-    "album": {
-      "name": "Greatest Hits",
-      "release_date": "1988-11-22",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eb832efe061888ee7ef10456"
-    },
-    "duration_ms": 264906,
-    "explicit": false,
-    "external_urls": {
-      "spotify": "https://open.spotify.com/track/19Ym5Sg0YyOCa6ao21bdoG"
-    }
+    ]
   }
 }
